@@ -1,0 +1,8 @@
+pages\BrandsPage.class
+pages\MenuBarPage.class
+pages\EquipmentCarouselPage$EquipmentCarouselLocators.class
+pages\ProductPage.class
+pages\HomePage.class
+pages\BecomeCustomerPage.class
+pages\ContactUsPage.class
+pages\EquipmentCarouselPage.class
